@@ -49,19 +49,18 @@ Clone the repo:
 ```bash
 git clone https://github.com/YourUsername/clustering-evaluation-metrics.git
 cd clustering-evaluation-metrics
+```
 Install dependencies:
-
-bash
-Copy
-Edit
+```bash
 pip install -r requirements.txt
+```
+
 Run the notebook:
 
-bash
-Copy
-Edit
 jupyter notebook notebook.ipynb
+
 🛠️ Technologies Used
+
 Python 3
 
 Scikit-learn
