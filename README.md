@@ -23,15 +23,20 @@ Additionally:
 
 ---
 
-## 📂 Repository Structure
-📁 clustering-evaluation-metrics
-│── notebook.ipynb # Main Jupyter Notebook with code and results
-│── README.md # Project documentation
-│── requirements.txt # Python dependencies
+## 🗂️ Dataset
+[Wholesale customers](https://archive.ics.uci.edu/dataset/292/wholesale+customers) from the UCI Machine Learning Repository: annual spending of 440 clients of a wholesale distributor across six product categories. It's included as `Wholesale customers data.csv`.
 
-yaml
-Copy
-Edit
+---
+
+## 📂 Repository Structure
+```
+📁 clustering-evaluation-metrics
+│── AI_ML - Ali_Badran - Task_4.ipynb   # Main notebook with code and results
+│── Wholesale customers data.csv        # Dataset
+│── requirements.txt                    # Python dependencies
+│── README.md
+│── LICENSE
+```
 
 ---
 
@@ -47,7 +52,7 @@ Edit
 ## 🔧 Installation & Usage
 Clone the repo:
 ```bash
-git clone https://github.com/YourUsername/clustering-evaluation-metrics.git
+git clone https://github.com/AliBadran716/clustering-evaluation-metrics.git
 cd clustering-evaluation-metrics
 ```
 Install dependencies:
@@ -56,17 +61,20 @@ pip install -r requirements.txt
 ```
 
 Run the notebook:
+```bash
+jupyter notebook "AI_ML - Ali_Badran - Task_4.ipynb"
+```
 
-jupyter notebook notebook.ipynb
+---
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
+- Python 3
+- scikit-learn
+- SciPy (dendrogram)
+- Matplotlib / Seaborn
+- NumPy / Pandas
 
-Python 3
+---
 
-Scikit-learn
-
-Matplotlib
-
-Seaborn
-
-NumPy / Pandas
+## 📄 License
+[MIT](LICENSE)
